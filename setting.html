@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Setting — Single Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="designtimecaps.css">
+</head>
+<body>
+
+
+  <div class="topbar">
+    <div class="brand">
+      <img src="time caps.png" class="preview-thumb">
+     
+    </div>
+
+    <div class="nav-buttons">
+        <a href="main.html"><button class="btn1">Home</button></a>
+        <a href="setting.html"><button class="btn1">Setting</button></a>
+        <a href="tools.html"><button class="btn1">Tools</button></a>
+        <a href="profil.html"><button class="btn1">Profile</button></a>
+    </div>
+  </div>
+
+  <div class="main">
+    <aside class="sidebar">
+      <nav class="menu">
+        <div class="item" data-page="display">Display</div>
+        <div class="item" data-page="account">Account</div>
+        <div class="item active" data-page="faq">FAQ</div>
+        <div class="item" data-page="contact">ContactUs</div>
+      </nav>
+    
+    </aside>
+
+    <section class="content-wrap">
+      <article id="display" class="page">
+       <h2>Display</h2>
+
+  <div class="card display-settings">
+
+    <div class="section">
+      <h3 class="section-title">Theme Mode</h3>
+
+      
+<button id="toggleMode">Toggle Mode</button>
+
+      <div class="option-row">
+        <label class="toggle-option">
+          <input type="radio" name="theme">
+          <div class="visual-button-cerah">Light Mode</div>
+        </label>
+
+
+
+        <label class="toggle-option">
+          <input type="radio" name="theme">
+          <div class="visual-button-gelap">Dark Mode</div>
+        </label>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="section">
+      <h3 class="section-title">Font Size</h3>
+
+      <div class="option-row">
+        <label class="toggle-option">
+          <input type="radio" name="fontsize">
+          <div class="visual-button-font-small">Small</div>
+        </label>
+
+        <label class="toggle-option">
+          <input type="radio" name="fontsize">
+          <div class="visual-button-font-medium">Medium</div>
+        </label>
+
+        <label class="toggle-option">
+          <input type="radio" name="fontsize">
+          <div class="visual-button-font-large">Large</div>
+        </label>
+      </div>
+    </div>
+
+  </div>
+      </article>
+
+      <article id="account" class="page">
+       <div class="settings-section">
+    <h2 class="section-title">Akun</h2>
+
+    <div class="setting-item">
+        <div class="setting-text">
+            <p class="setting-title">Ubah Username</p>
+            <p class="setting-desc">Mengganti nama pengguna Anda</p>
+        </div>
+        <button class="setting-btn">Edit</button>
+    </div>
+
+    <div class="setting-item">
+        <div class="setting-text">
+            <p class="setting-title">Ganti Email</p>
+            <p class="setting-desc">Perbarui alamat email akun</p>
+        </div>
+        <button class="setting-btn">Edit</button>
+    </div>
+
+    <div class="setting-item">
+        <div class="setting-text">
+            <p class="setting-title">Ganti Kata Sandi</p>
+            <p class="setting-desc">Ubah password untuk keamanan akun</p>
+        </div>
+        <button class="setting-btn">Edit</button>
+    </div>
+
+    <div class="setting-item">
+        <div class="setting-text">
+            <p class="setting-title">Info Akun</p>
+            <p class="setting-desc">Lihat informasi detail akun</p>
+        </div>
+        <button class="setting-btn">Lihat</button>
+    </div>
+
+    <div class="setting-item">
+        <div class="setting-text">
+            <p class="setting-title">Tanggal Login Terakhir</p>
+            <p class="setting-desc">20 November 2025 • 14:22</p>
+        </div>
+    </div>
+
+    <div class="logout-block">
+        <button class="logout-btn">Logout</button>
+    </div>
+</div>
+
+      </article>
+
+      <article id="faq" class="page active">
+       <div class="faq-container">
+<h2 class="section-faq">Frequently Asked Questions</h2>
+
+
+<details>
+<summary>What types of cleaning services do you offer?</summary>
+<p>We offer a range of services, including residential cleaning, deep cleaning, move-in/move-out cleaning, and seasonal deep cleaning.</p>
+</details>
+
+
+<details>
+<summary>Are your cleaning products eco-friendly?</summary>
+<p>Yes, we use environmentally safe products to ensure your home stays clean without harming the planet.</p>
+</details>
+
+
+<details>
+<summary>How do I schedule a cleaning service?</summary>
+<p>You can book through our website or contact our support team to arrange an appointment.</p>
+</details>
+
+
+<details>
+<summary>Do I need to be home during the cleaning?</summary>
+<p>No, it’s optional. You may provide access instructions to our team.</p>
+</details>
+
+
+<details>
+<summary>What if I’m not satisfied with the cleaning?</summary>
+<p>We provide a satisfaction guarantee. Contact us within 24 hours, and we’ll re-clean the area for free.</p>
+</details>
+</div>
+        </div>
+      </article>
+
+      <article id="contact" class="page">
+        
+        <div class="card-kontak">
+
+            <section id="contact-section">
+<div class="contact-info">
+<h1><span style="background-color: rgb(214, 214, 214); color: rgb(45, 46, 49); padding: 2%; ">Contact Us</span></h1>
+<p>Interested in working together? Fill out the Project Inquiry form</p>
+<br>
+<p><strong>TIme Capsule Group</strong></p>
+<p>Ketintang Surabaya East Java Indonesia</p>
+<p>Timecapsule@gmail.com</p>
+<p>+6281359264810</p>
+
+</div>
+
+
+<form class="contact-form" id="contactForm">
+<div class="form-group">
+<input type="text" id="name" placeholder="Name" />
+</div>
+<div class="form-group">
+<input type="email" id="email" placeholder="Email" />
+</div>
+<div class="form-group">
+<input type="text" id="subject" placeholder="Subject" />
+</div>
+<div class="form-group">
+<textarea id="message" placeholder="Message"></textarea>
+</div>
+
+
+<button type="submit" id="send-btn" class="send-btn">SEND</button>
+</form>
+</section>
+         
+        </div>
+      </article>
+    </section>
+  </div>
+</div>
+
+<script>
+
+  const menuItems = document.querySelectorAll('.menu .item');
+  const pages = document.querySelectorAll('.page');
+
+  function setActivePage(pageId){
+    pages.forEach(p => p.id === pageId ? p.classList.add('active') : p.classList.remove('active'));
+    menuItems.forEach(mi => {
+      mi.dataset.page === pageId ? mi.classList.add('active') : mi.classList.remove('active');
+    });
+  }
+
+  menuItems.forEach(mi=>{
+    mi.onclick = () => setActivePage(mi.dataset.page);
+
+
+  });
+
+
+
+  const toggleBtn = document.getElementById("toggleMode");
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+  });
+
+
+
+
+</script>
+
+<script src="mode.js"></script>
+
+</body>
+</html>
